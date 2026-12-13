@@ -1,4 +1,4 @@
-# PureVPN_report
+# CVE-2026-150717
 
 # Vulnerability Report — PureVPN macOS Privileged Helper Local Privilege Escalation
 | Field | Value |
@@ -9,10 +9,12 @@
 | **Component** | `PureVPN.app/Contents/Library/LaunchServices/com.purevpn.macapp.HelperTool` |
 | **Signing** | GZ Systems Limited, team `4H849Z7V2K`, signed 2019-12-19 |
 | **Vulnerability class** | Missing client authentication in privileged NSXPC listener + insecure deserialization + command injection via `NSTask` |
-| **Severity** | **Critical** (CVSS ~9.3 / high-impact local privilege escalation) |
+| **Severity** | **High** (CVSS ~7.1 / high-impact local privilege escalation) |
 | **CWE** | CWE-306 (Missing Authentication), CWE-502 (Insecure Deserialization), CWE-78 (OS Command Injection) |
 | **Related** | CVE-2018-6822 / VerSprite VS-2018-002 (same defect class) |
 ---
+<img width="1915" height="912" alt="image" src="https://github.com/user-attachments/assets/ee8da542-7ccc-4cef-b636-2de2d09dc119" />
+
 ## 1. Executive summary
 PureVPN 7.2.1 for macOS installs a privileged helper tool
 (`com.purevpn.macapp.HelperTool`) that runs as **root** as a `LaunchDaemon`. The
